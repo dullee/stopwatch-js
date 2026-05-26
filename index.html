@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <script src="main.js" defer></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="mainDiv">
+      <div class="timeUnitDiv">
+        <p>hours</p>
+        <p>minutes</p>
+        <p>seconds</p>
+      </div>
+      <h1>00:00:00,00</h1>
+      <div class="buttonDiv">
+        <button id="startButton" onclick="toggleTimer()">Start</button>
+        <button onclick="saveLapTime()">Lap</button>
+        <button onclick="resetTimer()">Reset</button>
+      </div>
+      <ul id="listEl"></ul>
+    </div>
+  </body>
+</html>
